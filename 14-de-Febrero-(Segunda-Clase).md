@@ -1,7 +1,7 @@
 ## 14 de Febrero
 
 ### Repaso
-La clase inició con la ayuda de un estudiante aleatorio, encargado de recordarle al grupo las actividades realizadas en la clase interior. Esta dinámica se hará en cada clase.
+La clase inició con la ayuda de un estudiante aleatorio, encargado de recordarle al grupo las actividades realizadas en la clase anterior. Esta dinámica se hará en cada clase.
 
 ### Objetos
 Se empezó la sección hablando y describiendo las características de un objeto, un carro. Cada uno de estas características representa un atributo. También se habló de las diferentes acciones que el carro puede realizar, como acelerar, frenar, girar, entre otros, es decir, los métodos.
