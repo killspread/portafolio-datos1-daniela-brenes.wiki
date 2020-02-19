@@ -15,6 +15,7 @@ Los métodos son operaciones que provocan cambios en los atributos de los objeto
 Cuando se tiene la clase lista, que funciona como el plano para los objetos, es hora de crearlos. La _instanciación_  es esta creación del objeto a partir del molde, es decir, la clase. Una instancia y un objeto son esencialmente lo mismo, ya que están creados a partir de una clase. Las instancias son creadas a partir de la misma clase, pero son entidades completamente independientes. Si se llama un método en una instancia específica, esta lo ejecuta, pero demás instancias no se ven afectadas por este comando.
 
 **Herencia**  
-En POO diferentes clases pueden compartir atributos y métodos utilizando _herencia_. En esta dinámica, a la clase hija que hereda las características se le llama _clase derivada_ o _subclase_. Mientras que la clase padre que brinda las características se llama _clase base_ o _superclase_. A la clase hija se le puedan agregar nuevos métodos y atributos que la clase padre no tiene.
+En POO diferentes clases pueden compartir atributos y métodos utilizando _herencia_. En esta dinámica, a la clase hija que hereda las características se le llama _clase derivada_ o _subclase_. Mientras que la clase padre que brinda las características se llama _clase base_ o _superclase_. A la clase hija se le puedan agregar nuevos métodos y atributos que la clase padre no tiene. Por esto, la herencia permite reciclar código, y es un tipo de relación.  
 
-**Polimorfismo**
+**Polimorfismo**  
+El polimorfismo está muy relacionado con la herencia, y permite tratar dos objetos diferentes como si fueran el mismo. Una subclase puede modificar alguno de los métodos que heredó, eso se llama _sobreescritura_.  
