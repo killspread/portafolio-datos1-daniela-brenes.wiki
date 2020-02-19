@@ -12,8 +12,9 @@ Se anunció que el primer taller que va a dar el tutor del curso, es de GitHub, 
 Los métodos son operaciones que provocan cambios en los atributos de los objetos. Los métodos definen la interfaz de un objeto, ya que los métodos nos permiten interactuar con el objeto, y son la conexión entre el objeto y el usuario. Son señales o mensajes enviados al objeto con comandos.
 
 **Instancia**    
-Cuando se tiene la clase lista, que funciona como el plano para los objetos, es hora de crearlos. La _instanciación_  es esta creación del objeto a partir del molde, es decir, la clase. Una instancia y un objeto son esencialmente lo mismo, ya que están creados a partir de una clase. 
+Cuando se tiene la clase lista, que funciona como el plano para los objetos, es hora de crearlos. La _instanciación_  es esta creación del objeto a partir del molde, es decir, la clase. Una instancia y un objeto son esencialmente lo mismo, ya que están creados a partir de una clase. Las instancias son creadas a partir de la misma clase, pero son entidades completamente independientes. Si se llama un método en una instancia específica, esta lo ejecuta, pero demás instancias no se ven afectadas por este comando.
 
 **Herencia**  
+
 
 **Polimorfismo**
