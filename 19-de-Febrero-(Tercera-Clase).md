@@ -1,10 +1,18 @@
 ## 19 de Febrero  
 
+### Introducción de la Clase
+Un compañero del grupo hizo un pequeño resumen de la clase anterior.
 
+### Dudas de la Primera Tarea
+Se resolvieron dudas de la primera, como el que no se permiten las entregas tardías de la tarea. También se explicó que aunque no logremos terminar el proyecto, es mejor ir a la revisión.  
+Se anunció que el primer taller que va a dar el tutor del curso, es de GitHub, y que el próximo de Sockets en Java.
 
-**Métodos**  
+### Continuación POO
+**Métodos**   
+Los métodos son operaciones que provocan cambios en los atributos de los objetos. Los métodos definen la interfaz de un objeto, ya que los métodos nos permiten interactuar con el objeto, y son la conexión entre el objeto y el usuario. Son señales o mensajes enviados al objeto con comandos.
 
-**Instancia**  
+**Instancia**    
+Cuando se tiene la clase lista, que funciona como el plano para los objetos, es hora de crearlos. La _instanciación_  es esta creación del objeto a partir del molde, es decir, la clase. Una instancia y un objeto son esencialmente lo mismo, ya que están creados a partir de una clase. 
 
 **Herencia**  
 
