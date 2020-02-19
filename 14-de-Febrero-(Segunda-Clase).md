@@ -39,8 +39,3 @@ Una clase define los atributos y métodos que el objeto va a tener, y a partir d
 
 **Atributos**  
 Un atributo es un elemento con información o datos relacionado directamente a un objeto, en otras palabras, son 'variables' conectadas a un objeto.
-
-**Métodos**
-**Instancia**
-**Herencia**
-**Polimorfismo**
