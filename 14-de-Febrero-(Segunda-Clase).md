@@ -8,7 +8,9 @@ Se empezó la sección hablando y describiendo las características de un objeto
 
 Se utilizó una casa como una analogía, y la relación entre puertas y casa, que sería una relación objeto-objeto. En este caso las puertas son objetos más pequeños que interactúan con un objeto más grande (casa).
 
-### Paradigmas
+### Paradigmas  
+Se hizo una dinámica en grupos, en el que cada uno explicaba en qué consistía un paradigma, siendo estos: funcional, imperativo, lógico y POO. Luego, profundizamos en estos temas.  
+
 Un paradigma es un modelo utilizado para resolver un problema. Se puede aplicar en diferentes situaciones, como en programación. A continuación, un resumen de la materia abarcada:
 
 **Paradigma funcional**: se intenta modelar el mundo real por medio de matemáticas o teoría de funciones. El concepto principal en este paradigma son las funciones. Ejemplos de lenguages de programación: Scheme, Lisp, F#.
