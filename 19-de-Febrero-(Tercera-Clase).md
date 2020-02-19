@@ -19,3 +19,4 @@ En POO diferentes clases pueden compartir atributos y métodos utilizando _heren
 
 **Polimorfismo**  
 El polimorfismo está muy relacionado con la herencia, y permite tratar dos objetos diferentes como si fueran el mismo. Una subclase puede modificar alguno de los métodos que heredó, eso se llama _sobreescritura_.  
+Un __método abstracto__ es un método que no tiene detalles de implementación, solo tiene el nombre y los parámetros, y es heredado por la clase hija. Luego, la subclase puede agregarle las especifaciones y pasa a ser un _método concreto_.
