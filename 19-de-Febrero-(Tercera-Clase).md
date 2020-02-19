@@ -26,3 +26,18 @@ Consiste en tener varios métodos que se llamen igual, pero que se diferencian e
 
 **Modularidad**  
 La modularidad permite agrupar lógicamente abstracciones (que son clases) relacionadas. Cada agrupamiento de estos realizados, se vuelve un _módulo reutilizable_ que puede ser utilizado en diferentes proyectos, es decir, se practica la reutilización de código. Implementar módulos es una buena práctica.
+
+**Dinámica**
+Se hizo una dinámica en grupos, en donde cada uno investigaba sobre: Java, JVM, ByteCode, Java API, JDK y
+
+--> Java: es un lenguaje de programación orientada a objetos, y es de los lenguajes POO más completos. Una de sus características es su portabilidad.
+
+--> JVM: el Java Virtual Machine se ejecuta justo después del hardware, y por esto es que el lenguaje Java es portable, es decir, un programa creado en Java puede correrse en diferentes plataformas y sistemas operativos gracias a la JVM. Los códigos de Java se comunican con la JVM, y esta con el hardware.
+
+--> ByteCode: los programas de Java no se compilan, si no que generan el ByteCode que interactúa con la JVM.
+
+--> Java API: consiste en todas las clases y 
+
+--> JRE: es el Java Runtime Environment, y consiste en el JVM más algunas clases propias de Java.
+
+--> JDK: Java Development Kit incluye la API y otras herramientas como el Debugger.
