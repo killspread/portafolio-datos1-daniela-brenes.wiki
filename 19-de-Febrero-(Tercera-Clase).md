@@ -4,7 +4,7 @@
 Un compañero del grupo hizo un pequeño resumen de la clase anterior.
 
 ### Dudas de la Primera Tarea
-Se resolvieron dudas de la primera, como el que no se permiten las entregas tardías de la tarea. También se explicó que aunque no logremos terminar el proyecto, es mejor ir a la revisión.  
+Se resolvieron dudas de la primera tarea, como el que no se permiten las entregas tardías. También se explicó que aunque no logremos terminar el proyecto, es mejor ir a la revisión.  
 Se anunció que el primer taller que va a dar el tutor del curso, es de GitHub, y que el próximo de Sockets en Java.
 
 ### Continuación POO
@@ -36,7 +36,7 @@ Se hizo una dinámica en grupos, en donde cada uno investigaba sobre: Java, JVM,
 
 --> ByteCode: los programas de Java no se compilan, si no que generan el ByteCode que interactúa con la JVM.
 
---> Java API: consiste en todas las clases y 
+--> Java API: consiste en todas las clases y paquetes ya predeterminados (incluidos) en Java, para uso del programador.
 
 --> JRE: es el Java Runtime Environment, y consiste en el JVM más algunas clases propias de Java.
 
