@@ -1,8 +1,5 @@
 ## 19 de Febrero  
 
-### Introducción de la Clase
-Un compañero del grupo hizo un pequeño resumen de la clase anterior.
-
 ### Dudas de la Primera Tarea
 Se resolvieron dudas de la primera tarea, como el que no se permiten las entregas tardías. También se explicó que aunque no logremos terminar el proyecto, es mejor ir a la revisión.  
 Se anunció que el primer taller que va a dar el tutor del curso, es de GitHub, y que el próximo de Sockets en Java.
