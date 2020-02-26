@@ -1,0 +1,16 @@
+## Quiz #1
+Al inicio de la clase se hizo el primer quiz del semeste, en donde el tema principal fue POO.
+
+## Diagramas de Clase y Patrones de Diseño
+Al iniciar el siguiente tema, empezamos hablando de lo que se suele hacer al recibir un nuevo proyecto (personas que hacen un buen planeamiento, otros que hacen el código de una vez...).
+Está el concepto de **empírico** (lo primitivo) y lo **profesional** (a más detalle). 
+Vamos a enfocarnos en los Diagramas de Clase y Patrones de Diseño para tener una dirección a la hora de realizar un proyecto.
+
+## UML (Unified Modeling Language)  
+Es un lenguaje estándar para planos de software. El UML provee un enfoque profesional durante el SDLC (Software Development Life Cycle), que se basa en planeamientos, diseño, pruebas...  El UML es una notación formal para ingenieros en Computadores.  
+Cuando POO llegó, empezaron a aparecer alrededor de 50 métodos para diseño y creación de software usando POO. Los tres más destacados fueron:
+--> Booch
+--> OOSE (Object Oriented Software Engineering)
+--> OMT (Object Modeling Technique)  
+  
+Los tres autores de estos métodos unieron fuerzos para crear el consorcio de UML, y muchas empresas importantes como IBM, HP y Oracle también se unieron, y en 1996 la primer versión de UML fue lanzada. 
