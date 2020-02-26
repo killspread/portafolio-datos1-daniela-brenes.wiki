@@ -14,3 +14,9 @@ Cuando POO llegó, empezaron a aparecer alrededor de 50 métodos para diseño y 
 --> OMT (Object Modeling Technique)  
   
 Los tres autores de estos métodos unieron fuerzos para crear el consorcio de UML, y muchas empresas importantes como IBM, HP y Oracle también se unieron, y en 1996 la primer versión de UML fue lanzada. 
+
+¿Por qué modelamos software?
+--> Comunicar la estructura deseada y comportamiento de nuestro sistema.
+--> Visualizar y controlar la arquitectura del sistema.
+--> Entender mejor el sistema que estamos construyendo.
+--> Identificar riesgos, y planificar cómo atender cada uno.
