@@ -20,3 +20,18 @@ Los tres autores de estos métodos unieron fuerzos para crear el consorcio de UM
 --> Visualizar y controlar la arquitectura del sistema.
 --> Entender mejor el sistema que estamos construyendo.
 --> Identificar riesgos, y planificar cómo atender cada uno.
+
+Se modelan los proyectos porque se usan en otras áreas como construcción y arquitectura, para electrónicos, en sociología y en economía.  
+Un **modelo** es una abstracción.
+
+UML posee tres modelos:
+--> Modelo funcional
+--> Modelo de objetos
+--> Modelo dinámico
+
+Cada modelo está compuesto por un set de diagramas.
+
+##Diagrama de Clases
+También se le llama **vista estática**, ya que el diagrama no contiene información del sistema en ejecución. Para los diagramas de clase en este curso, se pide solo el nombre de la clase, los atributos (nombre y tipo) y los métodos (solo nombre con paréntesis).  
+Se habló de las diferentes relaciones entre clases por medio de flechas. Para relaciones de asociación en los proyectos, se requiere colocar el verbo para indicar en qué se relaciona la clase.
+La multiplicidad cuantifica la relación entre clases.
