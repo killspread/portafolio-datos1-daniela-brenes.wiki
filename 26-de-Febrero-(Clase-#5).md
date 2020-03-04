@@ -8,25 +8,25 @@ Vamos a enfocarnos en los Diagramas de Clase y Patrones de Diseño para tener un
 
 ## UML (Unified Modeling Language)  
 Es un lenguaje estándar para planos de software. El UML provee un enfoque profesional durante el SDLC (Software Development Life Cycle), que se basa en planeamientos, diseño, pruebas...  El UML es una notación formal para ingenieros en Computadores.  
-Cuando POO llegó, empezaron a aparecer alrededor de 50 métodos para diseño y creación de software usando POO. Los tres más destacados fueron:
---> Booch
---> OOSE (Object Oriented Software Engineering)
+Cuando POO llegó, empezaron a aparecer alrededor de 50 métodos para diseño y creación de software usando POO. Los tres más destacados fueron:  
+--> Booch  
+--> OOSE (Object Oriented Software Engineering)  
 --> OMT (Object Modeling Technique)  
   
 Los tres autores de estos métodos unieron fuerzos para crear el consorcio de UML, y muchas empresas importantes como IBM, HP y Oracle también se unieron, y en 1996 la primer versión de UML fue lanzada. 
 
-¿Por qué modelamos software?
---> Comunicar la estructura deseada y comportamiento de nuestro sistema.
---> Visualizar y controlar la arquitectura del sistema.
---> Entender mejor el sistema que estamos construyendo.
+¿Por qué modelamos software?  
+--> Comunicar la estructura deseada y comportamiento de nuestro sistema.  
+--> Visualizar y controlar la arquitectura del sistema.  
+--> Entender mejor el sistema que estamos construyendo.  
 --> Identificar riesgos, y planificar cómo atender cada uno.
 
 Se modelan los proyectos porque se usan en otras áreas como construcción y arquitectura, para electrónicos, en sociología y en economía.  
 Un **modelo** es una abstracción.
 
-UML posee tres modelos:
---> Modelo funcional
---> Modelo de objetos
+UML posee tres modelos:  
+--> Modelo funcional  
+--> Modelo de objetos  
 --> Modelo dinámico
 
 Cada modelo está compuesto por un set de diagramas.
