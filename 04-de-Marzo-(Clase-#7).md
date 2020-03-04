@@ -39,4 +39,18 @@ Sustantivos = clases
 Adjetivos = atributos  
 Verbos = métodos
 
-## Patrones de Diseño
+## Patrones de Diseño  
+Un **patrón** es una regularidad discernible en el mundo. Un diseñador experto sabe que no tiene que solucionar todos los problemas desde cero. En cambio, reutilizan soluciones que se han utilizado antes.
+
+## Patrón de diseño
+Es una solución general reutilizable a un problema común en el diseño de software. Un patrón contiene una descripción de cómo se comunican las clases y los objetos para resolver un problema en cierto contexto. Un patrón es una buena práctica, es una solución probada para un problema.  
+
+El primer catálogo de patrones de diseño se lanzó en 1994 por Erich Gamma, Richard Helm, Ralph Johnson y 
+John Vlissides. Ellos recopilaron las mejores prácticas en cuanto a diseño de software y también propusieron patrones diseñados por ellos. 
+
+Los patrones de diseño se pueden clasificar bajo dos criterios: propósito y alcance. El propósito refleja lo que un patrón hace, y el alcance es si el patrón aplica a clases u objetos.
+
+Hay varios tipos de propósitos:  
+--> Creacional: proceso de creación de objetos.  
+--> Estructurales: aplicar composición entre clases u objetos.  
+--> Comportamiento: forma en que clases u objetos pueden distribuirse responsabilidades.
