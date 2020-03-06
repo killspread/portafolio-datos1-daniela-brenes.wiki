@@ -1,0 +1,36 @@
+Se realizó el segundo quiz del curso.  
+También se habló de la segunda tarea extraclase, y de las revisiones de la primera tarea para la siguiente semana.
+
+## Patrones Creacionales  
+Aísla el proceso de instanciación. Se enfoca en:  
+--> Encapsular el conocimiento sobre cuáles clases concretas usa el sistema.  
+--> Oculta el método en el que se crean las instancias.
+
+### Singleton  
+Se asegura de que una clase tenga solo una instancia, e implementa una forma única o global de accesar a esa instancia. Singleton define un método static que le permite al cliente accesar a su única instancia. Se aplica cuando se necesita exactamente solo una instancia de la clase, o un único punto de acceso, como por ejemplo en los sistema bancarios.
+
+https://www.cs.unc.edu/~stotts/GOF/hires/Pictures/singl014.gif
+
+### Abstract Factory  
+Le interesa proveer una interfaz para crear familias de objetos relacionados o independientes sin especificar su clase concreta. Por ejemplo, una familia de productos como carros, puede tener diferentes modelos, como Hyudai, Nissan...
+Aplicar cuando:  
+--> Un sistema debe ser independiente de cómo sus productos son creados.  
+--> El sistema debe ser configurado con una de múltiples familias de productos.
+--> Cuando queremos dar una librería de productos y revelar solo su interfaz, no su implementación.
+https://upload.wikimedia.org/wikipedia/commons/7/71/Abstract_Factory_design_pattern.png  
+
+## Patrones Estructurales  
+Se enfatiza en la composición de objetos para obtener nuevas funcionalidades. Le concierne la manera en que los objetos y clases usan composición para formar estructuras más grandes.  
+  
+### Facade
+Su propósito es proveer una interfaz unificada a un grupo de interfaces en un subsistema. La fachada define una interface de alto nivel que hace un subsistema más fácil de hacer. Se tienen clientes que se comunican con los subsistemas indirectamentes a través de la fachada. Así los clientes no deberían tener acceso directo a los objetos de los subsistemas.  
+Aplica cuando se quiere proveer una interfaz sincella para muchos subsistemas complejos. También para mostrar una vista fácil del subsistema para el cliente, toda la ingeniería del sistema se le oculta. Otra razón es cuando hay muchas dependencias entre clientes y las clases de implementación. Permite desacoplar a los clientes de los subsistemas, y generar una acoplación fuerte entre clientes y la fachada, y la fachada y los subsistemas.
+
+https://www.cs.unc.edu/~stotts/GOF/hires/Pictures/facad057.gif
+
+### Adapter  
+Su propósito es convertir la interfaz de una clase en otra interfaz que los clientes esperan. Permite a dos clases trabajar juntas cuando antes no podían. Aplica cuando se quiere usar una clase que ya existe pero la interfaz de esa clase no es compatible con lo que se necesita.
+
+https://www.google.com/search?q=adapter+structure&client=firefox-b-e&sxsrf=ALeKk02ky2NXOm58E-jqQOC-3yY3gn3kdg:1583533990857&source=lnms&tbm=isch&sa=X&ved=2ahUKEwil7I7o84boAhVCU98KHTs3BV4Q_AUoAXoECA4QAw&biw=1920&bih=941#imgrc=blVxj7sSO5yeVM
+
+## Patrones 
