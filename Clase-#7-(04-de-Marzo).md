@@ -15,7 +15,6 @@ Se basa en que cierta clase independiente es un cascarón, y hay otras clases qu
 Hay software que permiten generar diagramas de clases a partir del códidgo creado (ingeniería inversa), como por ejemplo:  
 --> Microsoft Visio  
 --> Lucid chat  
---> Lucid chart  
 --> IBM Rational Software Architect  
 --> Eclipse plugins  
 --> DIA
