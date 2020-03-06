@@ -35,6 +35,7 @@ Cada modelo está compuesto por un set de diagramas.
 También se le llama **vista estática**, ya que el diagrama no contiene información del sistema en ejecución. Para los diagramas de clase en este curso, se pide solo el nombre de la clase, los atributos (nombre y tipo) y los métodos (solo nombre con paréntesis). 
 
 ![Class](https://user-images.githubusercontent.com/48813191/76088622-effb5c80-5f7d-11ea-9b07-a150c3160e43.png)
+![imagen](https://user-images.githubusercontent.com/48813191/76088983-8e87bd80-5f7e-11ea-84e7-de65592fd5dd.png)
  
 Se habló de las diferentes relaciones entre clases por medio de flechas. Para relaciones de asociación en los proyectos, se requiere colocar el verbo para indicar en qué se relaciona la clase.
 La multiplicidad cuantifica la relación entre clases.
