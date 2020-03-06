@@ -2,14 +2,23 @@ Se entregó el primer quiz a cada estudiante.
 
 Para esta clase, se tenía una tarea moral (la de buscar la diferencia entre agregación y composición en las relaciones entre clases). El profesor explicó el trato con las tareas morales: el día de la clase, se escoge a un estudiante para que de la respuesta de la tarea moral. Si responde erróneamente, todos los estudiantes tienen cero en un quiz, o en el siguiente quiz habrán dos preguntas muy difíciles.
 
+![comparison](https://user-images.githubusercontent.com/48813191/76089976-52edf300-5f80-11ea-9855-37556eb4f83a.png)
+
 ### Agregación y composición  
 La composición es una relación fuerte y la agregación una relación débil. Ambas se refieren a que una clase forma parte de otra (contenedores y contenidos).  
+
+![composition](https://user-images.githubusercontent.com/48813191/76090157-ad874f00-5f80-11ea-8917-b62253b292ed.png)
+![aggregation](https://user-images.githubusercontent.com/48813191/76090252-da3b6680-5f80-11ea-8e2a-8eaf0ed6b812.png)
 
 ### Herencia
 Se enfatizó en que el triángulo de la flecha siempre se dirige hacia la clase padre.
 
+![inheritance](https://user-images.githubusercontent.com/48813191/76090457-3b633a00-5f81-11ea-95a4-8a007046b03d.png)
+
 ### Relación de realización  
 Se basa en que cierta clase independiente es un cascarón, y hay otras clases que están relacionadas con la otra por medio de realización, y son clases que implementan ciertas acciones de la clase cascarón. Es decir, sin estas clases la clase cascarón existe, pero no puede hacer mucho.
+
+![realization](https://user-images.githubusercontent.com/48813191/76090817-dc51f500-5f81-11ea-872f-ef722b970ed4.png)
 
 ### Software para Diagramas de Clases  
 Hay software que permiten generar diagramas de clases a partir del códidgo creado (ingeniería inversa), como por ejemplo:  
