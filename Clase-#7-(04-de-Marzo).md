@@ -43,12 +43,12 @@ Para el DOO, se tienen varios pasos:
 **Fase 3 - Diseño:**  
 --> _Paso 1_: poner especial atención en los sustantivos en las historias de usuario. No es buena idea tratar de encontrar todas las clases en el diseño o pensar que todo va a salir bien en el primer intento. En el desarrollo de software las cosas tienden a ir evolucionando. Se pueden identificar clases que en la solución final ya no se encuentran. La solución final puede verse totalmente diferente del diseño inicia.
 
---> _Paso 2_: identificar cómo las clases interactúan unas con otras. Las clases en un diagrama de clases no deben estar aisladas (una clase que no se relacione con ninguna otra)
+--> _Paso 2_: identificar cómo las clases interactúan unas con otras. Las clases en un diagrama de clases no deben estar aisladas (una clase que no se relacione con ninguna otra).
 
 --> _Paso 3_: agregar atributos y métodos a cada clase ya identificada. Para las especificaciones de proyectos:  
-Sustantivos = clases  
-Adjetivos = atributos  
-Verbos = métodos
+sustantivos = clases  
+adjetivos = atributos  
+verbos = métodos
 
 ## Patrones de Diseño  
 Un **patrón** es una regularidad discernible en el mundo. Un diseñador experto sabe que no tiene que solucionar todos los problemas desde cero. En cambio, reutilizan soluciones que se han utilizado antes.
