@@ -39,5 +39,7 @@ También se le llama **vista estática**, ya que el diagrama no contiene informa
 Se habló de las diferentes relaciones entre clases por medio de flechas. Para relaciones de asociación en los proyectos, se requiere colocar el verbo para indicar en qué se relaciona la clase.
 La multiplicidad cuantifica la relación entre clases.
 
+[association](https://user-images.githubusercontent.com/48813191/76089724-d78c4180-5f7f-11ea-92e5-f3414a11d4e2.png)
+
 ### Tarea moral para la siguiente clase:
 Diferenciar entre agregación y composición, en las relaciones de asociación.
