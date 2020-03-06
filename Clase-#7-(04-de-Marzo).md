@@ -15,10 +15,13 @@ Se enfatizó en que el triángulo de la flecha siempre se dirige hacia la clase 
 
 ![inheritance](https://user-images.githubusercontent.com/48813191/76090457-3b633a00-5f81-11ea-95a4-8a007046b03d.png)
 
-### Relación de realización  
+### Realización  
 Se basa en que cierta clase independiente es un cascarón, y hay otras clases que están relacionadas con la otra por medio de realización, y son clases que implementan ciertas acciones de la clase cascarón. Es decir, sin estas clases la clase cascarón existe, pero no puede hacer mucho.
 
 ![realization](https://user-images.githubusercontent.com/48813191/76090817-dc51f500-5f81-11ea-872f-ef722b970ed4.png)
+
+### Resumen de las relaciones
+![uml](https://user-images.githubusercontent.com/48813191/76090871-02779500-5f82-11ea-972e-bd89ff09a309.png)
 
 ### Software para Diagramas de Clases  
 Hay software que permiten generar diagramas de clases a partir del códidgo creado (ingeniería inversa), como por ejemplo:  
