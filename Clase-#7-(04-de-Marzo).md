@@ -3,7 +3,7 @@ Se entregó el primer quiz a cada estudiante.
 Para esta clase, se tenía una tarea moral (la de buscar la diferencia entre agregación y composición en las relaciones entre clases). El profesor explicó el trato con las tareas morales: el día de la clase, se escoge a un estudiante para que de la respuesta de la tarea moral. Si responde erróneamente, todos los estudiantes tienen cero en un quiz, o en el siguiente quiz habrán dos preguntas muy difíciles.
 
 ### Agregación y composición  
-La composición es una relación fuerte y la agregación una relación débil. Ambas se refieren a que una clase forma parte de otra.  
+La composición es una relación fuerte y la agregación una relación débil. Ambas se refieren a que una clase forma parte de otra (contenedores y contenidos).  
 
 ### Herencia
 Se enfatizó en que el triángulo de la flecha siempre se dirige hacia la clase padre.
