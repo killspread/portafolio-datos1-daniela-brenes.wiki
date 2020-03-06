@@ -33,4 +33,17 @@ Su propósito es convertir la interfaz de una clase en otra interfaz que los cli
 
 https://www.google.com/search?q=adapter+structure&client=firefox-b-e&sxsrf=ALeKk02ky2NXOm58E-jqQOC-3yY3gn3kdg:1583533990857&source=lnms&tbm=isch&sa=X&ved=2ahUKEwil7I7o84boAhVCU98KHTs3BV4Q_AUoAXoECA4QAw&biw=1920&bih=941#imgrc=blVxj7sSO5yeVM
 
-## Patrones 
+## Patrones de comportamiento  
+Les conciernen los algoritmos y la asignación de responsabilidades entre varios objetos para obtener nuevas funcionalidades. Describe los patrones de comunicación entre clases u objetos.  
+
+### Observer  
+Propósito: define una dependencia de uno-a-muchos, en donde si en el objeto único hubo un cambio, todos los demás "listeners" se dan cuenta. Una implementación puede ser que si hay un cambio, el propio objeto único se da cuenta y notifica a los demás. Aplica cuando la abstracció que se intenta hacer tiene dos aspectos: uno dependiente de otro. También cuando el cambio en un objeto requiere cambiar otros y no se sabe cuántos otros hay. Y cuando un objeto debe poder notificar a otros.
+
+https://miro.medium.com/max/1018/1*8JJK77lDQS4nkjp-RHpuMA.jpeg
+
+Consecuencias:  
+--> Desacoplan al sujeto del observador.  
+--> Los observadores no tienen conocimiento de la presencia de los otros y no saben el costo de cada cambio en todo el sistema.  
+--> Es difícil para los observadores saber qué cambió.
+
+**Tarea moral para la siguiente clase**: investigar qué es un patrón de arquitectura, y sobre el patrón MVC (Model View Controller).
