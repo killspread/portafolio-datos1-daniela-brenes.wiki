@@ -11,3 +11,9 @@ Es uno de los patrones de arquitectura más comunes para implementar interfaces,
 **Modelo:** almacena la información que el controller solicita y que se le despliega al usuario en el view. Cuando ocurre en cambio en la información, el controller actualiza al modelo.
 
 **View:** solicita información del modelo y así tener una representación de salida para el usuario.  
+
+## Actividad de relajación  
+Se hizo una actividad de relajación entre los estudiantes, y se jugaron charadas en equipos.
+
+## Listas vs. Matrices vs. Arreglos  
+Después de la actividad, cada uno investiagó los conceptos de listas, matrices y arreglos en Java, a la vez que la diferencia entre ellos.
