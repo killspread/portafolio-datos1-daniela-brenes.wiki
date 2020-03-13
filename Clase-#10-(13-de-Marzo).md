@@ -13,4 +13,6 @@ Una matriz puede verse como un arreglo bidimensional, o como un arreglo de arreg
 ## Listas enlazadas  
 Son estructuras de datos lineales en donde cada elemento (nodo) es un objeto separado y no necesariamente están secuencialmente en la memoria. También son estructuras de datos dinámicas: el número de nodos no es fijo, la lista puede crecer o disminuir según la demanda, y cualquier programa que necesite lidiar con una cantidad indefinida de objetos va a necesitar una lista enlazada.  
   
-Un nodo contiene un campo de dato que es la referencia al otro nodo. Así se logra que los nodos no estén secuencialmente en memoria pero sí relacionados. Entonces, cada nodo está compuesto del dato y una referencia o dirección de memoria a otro nodo en la lista. El último nodo apunta a null en la referencia al otro nodo.
+Un nodo contiene un campo de dato que es la referencia al otro nodo. Así se logra que los nodos no estén secuencialmente en memoria pero sí relacionados. Entonces, cada nodo está compuesto del dato y una referencia o dirección de memoria a otro nodo en la lista. El último nodo apunta a null en la referencia al otro nodo.  
+  
+También se vio a grandes rasgos cómo crear nuevos nodos, insertarlos y eliminarlos de una lista.
