@@ -65,3 +65,6 @@ Hay varios tipos de propósitos:
 --> Creacional: proceso de creación de objetos.  
 --> Estructurales: aplicar composición entre clases u objetos.  
 --> Comportamiento: forma en que clases u objetos pueden distribuirse responsabilidades.
+
+## Clase de Repaso (Miércoles 29 de Abril)  
+Se habló de los conceptos de objeto, y de paradigmas, mencionando varos tipos de ellos. Se hizo una sopa de letras para encontrar dichos paradigmas. Luego se repasaron los diferentes conceptos de POO (herencia, modularidad, polimorfismo, etc), y se realizó un crucigrama para enfatizarlos.
