@@ -29,3 +29,6 @@ Es una decisión de diseño del programador, pero hay que tener cuidado de no ex
 
 ### Arreglos
 Tienen un largo limitado, no hay una palabra clave como tal para declarar uno.
+
+## Clase de Repaso (Miércoles 06 de Mayo)  
+Al principio de la clase se hizo una actividad con Kahoot. Se repasó el tema de UML y sus tres modelos, Diagrama de Clases y varios tipos de relaciones, y las tres fases para el Diseño en POO.
