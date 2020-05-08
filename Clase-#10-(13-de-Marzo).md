@@ -15,4 +15,7 @@ Son estructuras de datos lineales en donde cada elemento (nodo) es un objeto sep
   
 Un nodo contiene un campo de dato que es la referencia al otro nodo. Así se logra que los nodos no estén secuencialmente en memoria pero sí relacionados. Entonces, cada nodo está compuesto del dato y una referencia o dirección de memoria a otro nodo en la lista. El último nodo apunta a null en la referencia al otro nodo.  
   
-También se vio a grandes rasgos cómo crear nuevos nodos, insertarlos y eliminarlos de una lista.
+También se vio a grandes rasgos cómo crear nuevos nodos, insertarlos y eliminarlos de una lista.  
+
+## Clase de Repaso (Viernes 08 de Mayo)  
+Se inició la clase con un Kahoot, se repasó el tema de Patrones de Diseño: según categorías de propósito (Creacional, Estructural y de Comportamiento) y sus respectivos ejemplos. También se repasó el tema de Patrones de Diseño, con énfasis en Model-View-Controller.
