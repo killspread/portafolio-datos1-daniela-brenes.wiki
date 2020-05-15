@@ -1,5 +1,5 @@
 ## Clases Virtualizadas
-Se firmó una lista al inicio de la clase haciendo constar que si se llega a virtualizar el curso, tenemos los recursos necesarios para esto, como internet, etc-
+Se firmó una lista al inicio de la clase haciendo constar que si se llega a virtualizar el curso, tenemos los recursos necesarios para esto, como internet, etc.
 
 ## Arreglos  
 Los arreglos tienen limitaciones:  
