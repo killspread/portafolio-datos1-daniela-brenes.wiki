@@ -1,0 +1,1 @@
+Como las clases anteriores, se empezó con un Kahoot sobre los temas de la clase anterior.
