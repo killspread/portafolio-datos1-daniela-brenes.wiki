@@ -19,7 +19,7 @@ Se hizo una actividad de relajación entre los estudiantes, y se jugaron charada
 Después de la actividad, cada uno investiagó los conceptos de listas, matrices y arreglos en Java, a la vez que la diferencia entre ellos.
 
 ## Abstract Data Types  
-Son un conjunto de objetos que tienen definidos un conjunto de operaciones. Son abstracciones matemáticas. Cuando decimos **tipos de datos**, pensamos en integers, booleans... Pero los **tipos de datos abstractos** hablamos de listas, colas, conjuntos y grafos.  
+Son un conjunto de objetos que tienen definidos un conjunto de operaciones. Son abstracciones matemáticas. Cuando decimos **tipos de datos**, pensamos en integers, booleans... Pero los **tipos de datos abstractos** se refieren a listas, colas, conjuntos y grafos.  
 
 ¿Cómo se implementan los ADT en Java?  
 Las clases se pueden usar para implementar ADTs porque permiten esconder los detalles de implementación. Hacer operaciones con los ADT solo es llamar los métodos de la clase. Los ADT no son conceptos de POO.
