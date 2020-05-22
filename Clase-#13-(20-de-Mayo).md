@@ -2,9 +2,9 @@ En la clase de hoy no hubo Kahoot debido a que el último tema (listas) era muy 
 
 ## Stacks (Pilas)  
 Son estructuras de datos en las que solo se puede acceder a un elemento (el último que se agregó). Los procesadores y compiladores funcionan como pilas. Cuando se agrega un elemento, se agrega en el tope de la estructura.
-Algunos métodos:
+Algunos métodos:  
 **Pop**: elimina el elemento que está en la posición más alta del stack.  
-**Push**: agrega un nuevo elemento en la parte más arriba del stack.
+**Push**: agrega un nuevo elemento en la parte más arriba del stack.  
 **Peek**: obtiene el primer elemento del stack.
 
 ## Queques (Colas)  
