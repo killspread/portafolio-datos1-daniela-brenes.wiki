@@ -15,7 +15,7 @@ Se asegura de que una clase tenga solo una instancia, e implementa una forma ún
 Le interesa proveer una interfaz para crear familias de objetos relacionados o independientes sin especificar su clase concreta. Por ejemplo, una familia de productos como carros, puede tener diferentes modelos, como Hyudai, Nissan...
 Aplicar cuando:  
 --> Un sistema debe ser independiente de cómo sus productos son creados.  
---> El sistema debe ser configurado con una de múltiples familias de productos.
+--> El sistema debe ser configurado con una de múltiples familias de productos.  
 --> Cuando queremos dar una librería de productos y revelar solo su interfaz, no su implementación.
 
 ![abstractfactory](https://user-images.githubusercontent.com/48813191/76281727-8f10a480-625b-11ea-97dc-d84b676948dd.png)
