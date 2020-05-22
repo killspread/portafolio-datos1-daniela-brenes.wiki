@@ -16,7 +16,7 @@ Es uno de los patrones de arquitectura más comunes para implementar interfaces,
 Se hizo una actividad de relajación entre los estudiantes, y se jugaron charadas en equipos.
 
 ## Listas vs. Matrices vs. Arreglos  
-Después de la actividad, cada uno investiagó los conceptos de listas, matrices y arreglos en Java, a la vez que la diferencia entre ellos.
+Después de la actividad, cada uno investigó los conceptos de listas, matrices y arreglos en Java, a la vez que la diferencia entre ellos.
 
 ## Abstract Data Types  
 Son un conjunto de objetos que tienen definidos un conjunto de operaciones. Son abstracciones matemáticas. Cuando decimos **tipos de datos**, pensamos en integers, booleans... Pero los **tipos de datos abstractos** se refieren a listas, colas, conjuntos y grafos.  
