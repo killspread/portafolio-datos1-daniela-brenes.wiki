@@ -8,7 +8,7 @@ Es uno de los patrones de arquitectura más comunes para implementar interfaces,
   
 **Controller:** envía comandos al modelo para actualizar el estado de este, y también envía comandos al view para actualizar la representación del modelo. Contiene la lógica principal de la aplicación y el flujo de la interacción de usuario.
 
-**Modelo:** almacena la información que el controller solicita y que se le despliega al usuario en el view. Cuando ocurre en cambio en la información, el controller actualiza al modelo.
+**Modelo:** almacena la información que el controller solicita y que se le despliega al usuario en el view. Cuando ocurre un cambio en la información, el controller actualiza al modelo.
 
 **View:** solicita información del modelo y así tener una representación de salida para el usuario.  
 
