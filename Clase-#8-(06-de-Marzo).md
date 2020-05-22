@@ -24,8 +24,8 @@ Aplicar cuando:
 Se enfatiza en la composición de objetos para obtener nuevas funcionalidades. Le concierne la manera en que los objetos y clases usan composición para formar estructuras más grandes.  
   
 ### Facade
-Su propósito es proveer una interfaz unificada a un grupo de interfaces en un subsistema. La fachada define una interface de alto nivel que hace un subsistema más fácil de hacer. Se tienen clientes que se comunican con los subsistemas indirectamentes a través de la fachada. Así los clientes no deberían tener acceso directo a los objetos de los subsistemas.  
-Aplica cuando se quiere proveer una interfaz sincella para muchos subsistemas complejos. También para mostrar una vista fácil del subsistema para el cliente, toda la ingeniería del sistema se le oculta. Otra razón es cuando hay muchas dependencias entre clientes y las clases de implementación. Permite desacoplar a los clientes de los subsistemas, y generar una acoplación fuerte entre clientes y la fachada, y la fachada y los subsistemas.
+Su propósito es proveer una interfaz unificada a un grupo de interfaces en un subsistema. La fachada define una interfaz de alto nivel que hace a un subsistema más fácil de hacer. Se tienen clientes que se comunican con los subsistemas indirectamente a través de la fachada. Así los clientes no deberían tener acceso directo a los objetos de los subsistemas.  
+Aplica cuando se quiere proveer una interfaz sencilla para muchos subsistemas complejos. También para mostrar una vista fácil del subsistema para el cliente, toda la ingeniería del sistema se le oculta. Otra razón es cuando hay muchas dependencias entre clientes y las clases de implementación. Permite desacoplar a los clientes de los subsistemas, y generar una acoplación fuerte entre clientes y la fachada, y la fachada y los subsistemas.
 
 ![facade](https://user-images.githubusercontent.com/48813191/76281775-b23b5400-625b-11ea-80ee-fba142685a31.png)
 
