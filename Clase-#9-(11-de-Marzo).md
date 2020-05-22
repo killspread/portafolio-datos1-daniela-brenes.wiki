@@ -1,7 +1,7 @@
 Se empezó la clase hablando de la tarea moral, en la que había que investigar sobre patrones de arquitectura y el patrón en específico MVC.
 
 ## Patrones de Arquitectura
-Los patrones de diseño nos ayudan a estructurar software a nivel de clases, y se aplican durante la fase de diseño, pero antes de esta etapa, los arquitectos de software tienen que definir la arquitectura del sistema. La arquitectura se encarga de definir los componentes del sistema, que son las piezas del sistema.
+Los patrones de diseño nos ayudan a estructurar software a nivel de clases y se aplican durante la fase de diseño, pero antes de esta etapa, los arquitectos de software tienen que definir la arquitectura del sistema. La arquitectura se encarga de definir los componentes del sistema, que son las piezas del sistema.
 
 ### MVC - Model View Controller  
 Es uno de los patrones de arquitectura más comunes para implementar interfaces, e implementa varias capas en el sistema.  
