@@ -1,0 +1,1 @@
+En este clase, se realizó el Quiz #3 por medios virtuales.
