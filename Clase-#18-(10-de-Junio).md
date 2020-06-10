@@ -1,0 +1,15 @@
+## Algoritmos de Búsqueda
+
+### Búsqueda binaria  
+-> Requiere que el arreglo esté ordenado  
+-> Trabaja con una de las dos mitades del array, dependiendo de si el valor medio es mayor o menor al buscado
+
+### Búsqueda por interpolación  
+--> Es una modificación del método anterior  
+--> El middle se calcula diferente  
+  
+### Hash  
+--> Permite mapear grandes cantidades de datos a grupo más pequeños  
+--> Es un algoritmo de búsqued rápido  
+--> Puede mapear varias llaves a un mismo índice.  
+--> Se aplica una función de hash.
