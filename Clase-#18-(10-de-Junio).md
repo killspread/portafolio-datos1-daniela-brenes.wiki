@@ -14,3 +14,6 @@
 --> Puede mapear varias llaves a un mismo índice.  
 --> Se aplica una función de hash.  
 --> Su desventaja son las colisiones (dos objetos que requieran tomar el mismo espacio/lugar). Manejar estas colisiones puede ser muy demandante.
+
+## Actividad #2  
+Se realizó la actividad #2 en grupos de tres.
