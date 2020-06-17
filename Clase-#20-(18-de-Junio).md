@@ -1,1 +1,1 @@
-.
+Al principio de la clase se hizo una actividad de desahogo, para hablar de cosas negativas y positivas que trae el entorno virtual de estudio.
