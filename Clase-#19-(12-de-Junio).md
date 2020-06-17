@@ -26,7 +26,7 @@ Nodos con el mismo padre son **hermanos**.
 El largo de un ruta es la cantidad de aristas en ella. El largo de una ruta de un nodo a sí mismo es 0.  
 La **profundidad** de un nodo es el largo de la ruta única de la raíz hasta él.  
 La raíz está a una profundidad de cero.  
-La altura de un nodo es el largo de la ruta más larga desde el nodo a una hoja.  
+La **altura** de un nodo es el largo de la ruta más larga desde el nodo a una hoja.  
 Un nodo es **visitado** si un programa recorre el árbol y llega al nodo para hacer una operación en él.  
 **Traverse a tree:** visitar todos los nodos en un orden específico.  
 
