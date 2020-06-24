@@ -14,8 +14,8 @@ Un heap tiene una muy rápida inserción, a comparación de arrays o listas. Es 
 **Completo**: si hay una posición libre para insertar nodos, esta no puede nodos a la derecha o abajo.  
 **Condición de heap**: cada llave de cada nodo debe ser mayor a las llaves de sus nodos hijos, por que se quiere implementar una cola y la prioridad.
 
-Padre de cierto nodo: (k-1)/2
-Hijo izquierdo de cierto nodo: (k*2)+1
+Padre de cierto nodo: (k-1)/2  
+Hijo izquierdo de cierto nodo: (k*2)+1  
 Hijo derecho de cierto nodo: (k*2)+1
 
 Donde k es la posición.
