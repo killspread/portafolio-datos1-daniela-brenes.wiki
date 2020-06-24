@@ -18,5 +18,7 @@ Padre de cierto nodo: (k-1)/2
 Hijo izquierdo de cierto nodo: (k*2)+1  
 Hijo derecho de cierto nodo: (k*2)+1
 
-Donde k es la posición.
+Donde k es la posición.  
+  
+## Actividad de seguimiento
 Al final de la clase se hizo una actividad por parte del profesor, donde iba grupo por grupo revisando al avance del Proyecto #2 de cada uno.
