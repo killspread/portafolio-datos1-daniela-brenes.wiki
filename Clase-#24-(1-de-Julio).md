@@ -25,4 +25,4 @@ La data se almacena solo en nodos hoja. Las páginas internas solo se usan para 
 Las inserciones se hacen sin hacer tanto split de nodos, prefiere hacer rotaciones internas.  
   
 ------------------------------------------------------------------------------------------------------  
-Se realizó la Actividad #3.
+Se realizó la Actividad #3 en grupos de 3 estudiantes.
