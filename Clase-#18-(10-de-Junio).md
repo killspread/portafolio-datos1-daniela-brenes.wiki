@@ -10,7 +10,7 @@
   
 ### Hash  
 --> Permite mapear grandes cantidades de datos a grupo más pequeños  
---> Es un algoritmo de búsqued rápido  
+--> Es un algoritmo de búsqueda rápido  
 --> Puede mapear varias llaves a un mismo índice.  
 --> Se aplica una función de hash.  
 --> Su desventaja son las colisiones (dos objetos que requieran tomar el mismo espacio/lugar). Manejar estas colisiones puede ser muy demandante.
