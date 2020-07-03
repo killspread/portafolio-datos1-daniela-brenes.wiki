@@ -8,4 +8,6 @@ Una expresión es una secuencia de tokens (componentes léxicos que siguen una s
 --> Cada subárbol es una subexpresión donde su raíz es el operador.  
 
 Se usan en compiladores.  
-El árbol se recorre de la manera: infijo, postfijo y prefijo.
+El árbol se recorre de la manera: infijo, postfijo y prefijo.  
+Se vieron ejemplos de cómo recorrer un árbol de expresión, preguntándoles a varios compañeros sobre el proceso que siguieron para recorrerlos.  
+Se vio la manera de a partir de una expresión, generar un stack y una output queue para crear el árbol.
