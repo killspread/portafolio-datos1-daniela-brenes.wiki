@@ -30,4 +30,8 @@ Se pueden representar grafos de dos maneras:
   
 La elección depende del grafo. Si es muy denso (muchos arcos) es mejor una matriz de adyacencia.  
   
-### 
+### Matriz de adyacencia  
+Si el grafo es no dirigido, le pongo un 1 al espacio de la matriz que relaciona dos nodos si estos se comunican, y un 0 si no.  
+Si el grafo es dirigido, en vez de un 1 se pone el peso de la arista de comunicación.  
+  
+Recorrer un árbol implica visitar todos los nodos alcanzables desde un nodo específico.
