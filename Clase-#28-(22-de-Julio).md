@@ -12,8 +12,8 @@ Para calcular los valores en cada posición de la matriz *k* de las *n* iteracio
   
 Dk[i,j] = minimum ( Dk-1[i,j] , Dk-1[i,k] + Dk-1[k,j] )  
   
-Para rellenar las matrices Qk:  
-  
-            Qk-1[i,j]  si  Dk-1[i,j]  <=  Dk-1[i,k] + Dk-1[k,j]
-Qk[i,j] = 
-            Qk-1[k,j]  si  Dk-1[i,j]  <=  
+Para rellenar las matrices Qk, se tiene que Qk[i,j] es
+ 
+Qk-1[i,j]  si  Dk-1[i,j]  <=  Dk-1[i,k] + Dk-1[k,j]  
+
+Qk-1[k,j]  si  Dk-1[i,j]  <=  
